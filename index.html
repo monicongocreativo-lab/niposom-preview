@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Niposom Header Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+      <div class="utility-bar" aria-label="Informação institucional">
+        <div class="header-shell utility-inner">
+          <p>Distribuição tecnológica portuguesa desde 1976</p>
+          <div class="utility-links" aria-label="Acessos rápidos">
+            <a href="#catalogos">Catálogos</a>
+            <a href="#contacto">Contacto comercial</a>
+            <a href="#idioma">PT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="primary-bar">
+        <div class="header-shell primary-inner">
+          <a class="brand" href="/" aria-label="Niposom início">
+            <img src="./assets/niposom-logo.png" alt="Niposom" />
+          </a>
+
+          <form class="header-search" role="search" action="#catalogo" aria-label="Pesquisar catálogo Niposom">
+            <label class="sr-only" for="site-search">Pesquisar catálogo</label>
+            <span class="search-symbol" aria-hidden="true"></span>
+            <input id="site-search" name="q" type="search" placeholder="Pesquisar produtos, marcas, referências..." autocomplete="off" />
+            <button type="submit">Pesquisar</button>
+          </form>
+
+          <div class="desktop-actions" aria-label="Ações principais">
+            <a class="action-link" href="#cliente">Área de Cliente</a>
+            <a class="action-button" href="#parceiro">Tornar-se Parceiro</a>
+          </div>
+
+          <button class="mobile-menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-button>
+            <span class="menu-icon" aria-hidden="true"></span>
+            <span class="sr-only">Abrir menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="navigation-bar">
+        <div class="header-shell nav-inner">
+          <nav class="desktop-nav" aria-label="Navegação principal">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <button class="nav-trigger" type="button">Catálogo</button>
+                <div class="mega-panel">
+                  <div>
+                    <p class="panel-kicker">Áreas de produto</p>
+                    <a href="#informatica">Informática</a>
+                    <a href="#redes">Redes e telecomunicações</a>
+                    <a href="#electronica">Electrónica</a>
+                    <a href="#teste-medida">Teste e medida</a>
+                  </div>
+                  <div>
+                    <p class="panel-kicker">Compra profissional</p>
+                    <a href="#novidades">Novidades</a>
+                    <a href="#acabados-chegar">Acabados de chegar</a>
+                    <a href="#catalogos">Catálogos PDF</a>
+                    <a href="#cliente">Área de Cliente</a>
+                  </div>
+                </div>
+              </li>
+              <li class="nav-item">
+                <button class="nav-trigger" type="button">Marcas</button>
+                <div class="mega-panel">
+                  <div>
+                    <p class="panel-kicker">Marcas próprias</p>
+                    <a href="#ntech">NTech</a>
+                    <a href="#blueray">BlueRay</a>
+                    <a href="#eurosys">Eurosys</a>
+                    <a href="#eurotech">Eurotech</a>
+                  </div>
+                  <div>
+                    <p class="panel-kicker">Distribuição</p>
+                    <a href="#asus">Asus, AMD, Intel</a>
+                    <a href="#kingston">Kingston, Crucial, Adata</a>
+                    <a href="#gigabyte">Gigabyte, MSI, TP-Link</a>
+                    <a href="#todas-marcas">Todas as marcas</a>
+                  </div>
+                </div>
+              </li>
+              <li class="nav-item">
+                <button class="nav-trigger" type="button">Soluções</button>
+                <div class="mega-panel">
+                  <div>
+                    <p class="panel-kicker">Para negócios</p>
+                    <a href="#integradores">Integradores</a>
+                    <a href="#retalho">Retail e grandes superfícies</a>
+                    <a href="#empresas">Empresas</a>
+                    <a href="#educacao">Educação e manutenção</a>
+                  </div>
+                  <div>
+                    <p class="panel-kicker">Configurações</p>
+                    <a href="#office">Office PCs</a>
+                    <a href="#gaming">Gaming PCs</a>
+                    <a href="#workstations">Workstations</a>
+                    <a href="#mini-pcs">Mini PCs e AIO</a>
+                  </div>
+                </div>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#parceiros">Parceiros</a></li>
+              <li class="nav-item"><a class="nav-link" href="#suporte-rma">Suporte/RMA</a></li>
+              <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Menu móvel" data-mobile-menu>
+        <form class="mobile-search" role="search" action="#catalogo" aria-label="Pesquisar catálogo Niposom">
+          <label class="sr-only" for="mobile-site-search">Pesquisar catálogo</label>
+          <span class="search-symbol" aria-hidden="true"></span>
+          <input id="mobile-site-search" name="q" type="search" placeholder="Pesquisar produtos..." autocomplete="off" />
+          <button type="submit">Pesquisar</button>
+        </form>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#marcas">Marcas</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#parceiros">Parceiros</a>
+        <a href="#suporte-rma">Suporte/RMA</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contacto">Contacto</a>
+        <div class="mobile-actions">
+          <a class="action-link" href="#cliente">Área de Cliente</a>
+          <a class="action-button" href="#parceiro">Tornar-se Parceiro</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero-carousel" aria-label="Destaques Niposom" data-carousel>
+        <div class="hero-slides">
+          <article class="hero-slide is-active" data-slide>
+            <img src="./assets/hero-packaging.png" alt="Produtos e materiais Niposom preparados para distribuição" />
+            <div class="hero-overlay"></div>
+            <div class="header-shell hero-content">
+              <p class="hero-kicker">Confiança para distribuidores</p>
+              <h1>Distribuição tecnológica portuguesa desde 1976</h1>
+              <p>
+                Catálogo profundo, marcas próprias e apoio comercial para revendedores,
+                integradores e empresas em todo o país.
+              </p>
+              <div class="hero-actions">
+                <a class="hero-button" href="#parceiro">Tornar-se Parceiro</a>
+                <a class="hero-link" href="#catalogo">Explorar catálogo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hero-slide" data-slide>
+            <img src="./assets/hero-monitor.png" alt="Monitor NTech para gaming e produtividade" />
+            <div class="hero-overlay"></div>
+            <div class="header-shell hero-content">
+              <p class="hero-kicker">Marcas próprias</p>
+              <h1>NTech, BlueRay, Eurosys e soluções prontas para o canal</h1>
+              <p>
+                Produtos selecionados para performance, disponibilidade e venda profissional
+                com suporte direto da Niposom.
+              </p>
+              <div class="hero-actions">
+                <a class="hero-button" href="#marcas">Ver marcas</a>
+                <a class="hero-link" href="#eurosys">Canal Eurosys</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hero-slide" data-slide>
+            <img src="./assets/hero-cooling.png" alt="Sistema de refrigeração NTech com iluminação RGB" />
+            <div class="hero-overlay"></div>
+            <div class="header-shell hero-content">
+              <p class="hero-kicker">Advertising futuro</p>
+              <h1>Espaço preparado para campanhas, novidades e lançamentos</h1>
+              <p>
+                O hero pode receber banners comerciais, campanhas de marcas, novidades
+                de catálogo ou comunicação institucional.
+              </p>
+              <div class="hero-actions">
+                <a class="hero-button" href="#novidades">Ver novidades</a>
+                <a class="hero-link" href="#contacto">Falar com comercial</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <button class="hero-arrow hero-arrow-prev" type="button" aria-label="Destaque anterior" data-carousel-prev></button>
+        <button class="hero-arrow hero-arrow-next" type="button" aria-label="Destaque seguinte" data-carousel-next></button>
+
+        <div class="hero-dots" aria-label="Selecionar destaque">
+          <button class="is-active" type="button" aria-label="Ir para destaque 1" aria-current="true" data-carousel-dot></button>
+          <button type="button" aria-label="Ir para destaque 2" data-carousel-dot></button>
+          <button type="button" aria-label="Ir para destaque 3" data-carousel-dot></button>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Bloco de confiança">
+        <div class="header-shell trust-grid">
+          <div class="trust-item">
+            <strong>1976</strong>
+            <span>Experiência no mercado português</span>
+          </div>
+          <div class="trust-item">
+            <strong>7k+</strong>
+            <span>Rede histórica de distribuidores</span>
+          </div>
+          <div class="trust-item">
+            <strong>5</strong>
+            <span>Marcas próprias no ecossistema</span>
+          </div>
+          <div class="trust-item">
+            <strong>RMA</strong>
+            <span>Suporte técnico e pós-venda</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog-preview" id="catalogo" aria-labelledby="catalog-title">
+        <div class="header-shell catalog-heading">
+          <div>
+            <p class="section-kicker">Catálogo Niposom</p>
+            <h2 id="catalog-title">Novidades e acabados de chegar</h2>
+          </div>
+          <p>
+            Filtra rapidamente por marca, família e tipo de produto para chegar ao
+            artigo certo sem perder a visão de catálogo.
+          </p>
+        </div>
+
+        <div class="header-shell catalog-layout" data-catalog>
+          <aside class="catalog-filters" aria-label="Filtros do catálogo">
+            <div class="filter-header">
+              <h3>Filtrar catálogo</h3>
+              <button type="button" data-clear-filters>Limpar</button>
+            </div>
+
+            <label class="catalog-search">
+              <span>Pesquisar nas novidades</span>
+              <input type="search" placeholder="Referência, marca ou produto" data-catalog-query />
+            </label>
+
+            <details class="filter-group" open>
+              <summary>Marcas</summary>
+              <div class="filter-options" data-expandable-filter>
+                <label><input type="checkbox" value="NTECH" data-filter="brand" /> NTECH</label>
+                <label><input type="checkbox" value="BLUERAY" data-filter="brand" /> BLUERAY</label>
+                <label><input type="checkbox" value="KINGSTON" data-filter="brand" /> KINGSTON</label>
+                <label><input type="checkbox" value="ASUS" data-filter="brand" /> ASUS</label>
+                <label><input type="checkbox" value="CRUCIAL" data-filter="brand" /> CRUCIAL</label>
+                <div class="extra-filter-options" hidden data-extra-options>
+                  <label><input type="checkbox" value="ADATA" data-filter="brand" /> ADATA</label>
+                  <label><input type="checkbox" value="AMD" data-filter="brand" /> AMD</label>
+                  <label><input type="checkbox" value="AOC" data-filter="brand" /> AOC</label>
+                  <label><input type="checkbox" value="ASROCK" data-filter="brand" /> ASROCK</label>
+                  <label><input type="checkbox" value="GIGABYTE" data-filter="brand" /> GIGABYTE</label>
+                  <label><input type="checkbox" value="HP" data-filter="brand" /> HP</label>
+                  <label><input type="checkbox" value="INTEL" data-filter="brand" /> INTEL</label>
+                  <label><input type="checkbox" value="KFA2" data-filter="brand" /> KFA2</label>
+                  <label><input type="checkbox" value="LEXAR" data-filter="brand" /> LEXAR</label>
+                  <label><input type="checkbox" value="MSI" data-filter="brand" /> MSI</label>
+                  <label><input type="checkbox" value="TP-LINK" data-filter="brand" /> TP-LINK</label>
+                  <label><input type="checkbox" value="WD" data-filter="brand" /> WD</label>
+                </div>
+                <button class="filter-more" type="button" aria-expanded="false" data-filter-more data-more-label="Ver mais marcas" data-less-label="Ver menos marcas">
+                  <span aria-hidden="true">+</span>
+                  <span>Ver mais marcas</span>
+                </button>
+              </div>
+            </details>
+
+            <details class="filter-group" open>
+              <summary>Famílias</summary>
+              <div class="filter-options" data-expandable-filter>
+                <label><input type="checkbox" value="informatica" data-filter="family" /> Informática</label>
+                <label><input type="checkbox" value="redes" data-filter="family" /> Redes e telecomunicações</label>
+                <label><input type="checkbox" value="electronica" data-filter="family" /> Electrónica</label>
+                <label><input type="checkbox" value="teste-medida" data-filter="family" /> Teste e medida</label>
+                <div class="extra-filter-options" hidden data-extra-options>
+                  <label><input type="checkbox" value="alimentadores" data-filter="family" /> Alimentadores &amp; powerbanks</label>
+                  <label><input type="checkbox" value="caixas-pc" data-filter="family" /> Caixas PC</label>
+                  <label><input type="checkbox" value="computadores" data-filter="family" /> Computadores &amp; mini PCs</label>
+                  <label><input type="checkbox" value="discos-ssd" data-filter="family" /> Discos rígidos &amp; SSD</label>
+                  <label><input type="checkbox" value="memorias" data-filter="family" /> Memórias</label>
+                  <label><input type="checkbox" value="motherboards" data-filter="family" /> Motherboards</label>
+                  <label><input type="checkbox" value="placas-graficas" data-filter="family" /> Placas gráficas</label>
+                  <label><input type="checkbox" value="processadores" data-filter="family" /> Processadores</label>
+                  <label><input type="checkbox" value="servidores" data-filter="family" /> Servidores</label>
+                  <label><input type="checkbox" value="software" data-filter="family" /> Software</label>
+                  <label><input type="checkbox" value="pos" data-filter="family" /> Terminais POS</label>
+                </div>
+                <button class="filter-more" type="button" aria-expanded="false" data-filter-more data-more-label="Ver mais famílias" data-less-label="Ver menos famílias">
+                  <span aria-hidden="true">+</span>
+                  <span>Ver mais famílias</span>
+                </button>
+              </div>
+            </details>
+
+            <details class="filter-group" open>
+              <summary>Tipo de produto</summary>
+              <label><input type="checkbox" value="mini-pcs" data-filter="type" /> Mini PCs</label>
+              <label><input type="checkbox" value="monitores" data-filter="type" /> Monitores</label>
+              <label><input type="checkbox" value="cooling" data-filter="type" /> Cooling</label>
+              <label><input type="checkbox" value="armazenamento" data-filter="type" /> Armazenamento</label>
+              <label><input type="checkbox" value="componentes" data-filter="type" /> Componentes</label>
+              <label><input type="checkbox" value="pos" data-filter="type" /> POS</label>
+            </details>
+
+            <details class="filter-group" open>
+              <summary>Disponibilidade</summary>
+              <label><input type="checkbox" value="em-stock" data-filter="stock" /> Em stock</label>
+              <label><input type="checkbox" value="sob-encomenda" data-filter="stock" /> Sob encomenda</label>
+              <label><input type="checkbox" value="novidade" data-filter="status" /> Novidade</label>
+              <label><input type="checkbox" value="acabado-chegar" data-filter="status" /> Acabado de chegar</label>
+            </details>
+          </aside>
+
+          <div class="catalog-results">
+            <div class="results-toolbar">
+              <div>
+                <strong data-results-count>8 produtos</strong>
+                <span>Vista inicial para aprovação do módulo de catálogo</span>
+              </div>
+              <select aria-label="Ordenar produtos">
+                <option>Ordenar: mais recentes</option>
+                <option>Marca A-Z</option>
+                <option>Disponibilidade</option>
+              </select>
+            </div>
+
+            <div class="products-grid">
+              <article class="product-card" data-product data-brand="NTECH" data-family="informatica" data-type="mini-pcs" data-stock="sob-encomenda" data-status="novidade">
+                <div class="product-media"><img src="./assets/product-nuc.png" alt="NUC NTECH com caixa e documentação" /></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>NTECH</span><span>Novidade</span></div>
+                  <h3>NUC NTECH 1235U Windows 11 Pro</h3>
+                  <p>Mini PC compacto para escritório, balcão técnico e integração profissional.</p>
+                  <div class="product-footer"><span>Sob encomenda</span><a href="#produto-nuc">Ver detalhe</a></div>
+                </div>
+              </article>
+
+              <article class="product-card" data-product data-brand="NTECH" data-family="informatica" data-type="monitores" data-stock="em-stock" data-status="novidade">
+                <div class="product-media"><img src="./assets/product-monitor-back.png" alt="Monitor NTECH Artemis visto de trás" /></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>NTECH</span><span>Novidade</span></div>
+                  <h3>Monitor NTECH Artemis RX3 27&quot;</h3>
+                  <p>Monitor gaming e produtividade para revendedores com procura recorrente.</p>
+                  <div class="product-footer"><span>Em stock</span><a href="#produto-monitor">Ver detalhe</a></div>
+                </div>
+              </article>
+
+              <article class="product-card" data-product data-brand="NTECH" data-family="informatica" data-type="cooling" data-stock="em-stock" data-status="acabado-chegar">
+                <div class="product-media"><img src="./assets/product-watercooler.png" alt="Watercooler NTECH com três ventoinhas RGB" /></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>NTECH</span><span>Acabado de chegar</span></div>
+                  <h3>Watercooler RX360 A40 ARGB</h3>
+                  <p>Solução de refrigeração para builds gaming, workstations e PCs de alto desempenho.</p>
+                  <div class="product-footer"><span>Em stock</span><a href="#produto-watercooler">Ver detalhe</a></div>
+                </div>
+              </article>
+
+              <article class="product-card" data-product data-brand="NTECH" data-family="informatica" data-type="cooling" data-stock="em-stock" data-status="novidade">
+                <div class="product-media"><img src="./assets/product-fans.png" alt="Pack de ventoinhas NTECH Slayer RGB" /></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>NTECH</span><span>Novidade</span></div>
+                  <h3>Pack Slayer FX120 3DBX3</h3>
+                  <p>Ventoinhas ARGB para caixas, upgrades e montagem de sistemas personalizados.</p>
+                  <div class="product-footer"><span>Em stock</span><a href="#produto-fans">Ver detalhe</a></div>
+                </div>
+              </article>
+
+              <article class="product-card product-card-code" data-product data-brand="KINGSTON" data-family="informatica" data-type="armazenamento" data-stock="em-stock" data-status="novidade">
+                <div class="product-media product-code"><strong>KC3000</strong><span>SSD NVMe M.2</span></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>KINGSTON</span><span>Novidade</span></div>
+                  <h3>Disco SSD NVMe M.2 PCIe 4.0 2TB</h3>
+                  <p>Armazenamento de alta velocidade para desktop, workstation e integradores.</p>
+                  <div class="product-footer"><span>Em stock</span><a href="#produto-ssd">Ver detalhe</a></div>
+                </div>
+              </article>
+
+              <article class="product-card product-card-code" data-product data-brand="BLUERAY" data-family="informatica" data-type="armazenamento" data-stock="sob-encomenda" data-status="acabado-chegar">
+                <div class="product-media product-code"><strong>DS25</strong><span>Dock/Clone Station</span></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>BLUERAY</span><span>Acabado de chegar</span></div>
+                  <h3>Dock Station 2.5&quot;/3.5&quot; + M.2 NVMe</h3>
+                  <p>Clonagem e manutenção de discos para assistência técnica e balcões profissionais.</p>
+                  <div class="product-footer"><span>Sob encomenda</span><a href="#produto-dock">Ver detalhe</a></div>
+                </div>
+              </article>
+
+              <article class="product-card product-card-code" data-product data-brand="ASUS" data-family="informatica" data-type="componentes" data-stock="em-stock" data-status="novidade">
+                <div class="product-media product-code"><strong>AM5</strong><span>Motherboard</span></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>ASUS</span><span>Novidade</span></div>
+                  <h3>Motherboard ASUS AM5 série business</h3>
+                  <p>Base de configuração para PCs profissionais, gaming e builds por encomenda.</p>
+                  <div class="product-footer"><span>Em stock</span><a href="#produto-board">Ver detalhe</a></div>
+                </div>
+              </article>
+
+              <article class="product-card product-card-code" data-product data-brand="CRUCIAL" data-family="informatica" data-type="componentes" data-stock="em-stock" data-status="acabado-chegar">
+                <div class="product-media product-code"><strong>DDR5</strong><span>Memória</span></div>
+                <div class="product-info">
+                  <div class="product-meta"><span>CRUCIAL</span><span>Acabado de chegar</span></div>
+                  <h3>Memória Crucial DDR5 32GB</h3>
+                  <p>Memória para desktop e workstation com procura transversal no canal.</p>
+                  <div class="product-footer"><span>Em stock</span><a href="#produto-memoria">Ver detalhe</a></div>
+                </div>
+              </article>
+            </div>
+
+            <p class="empty-results" data-empty-results>Nenhum produto corresponde aos filtros selecionados.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="ad-strip-section" aria-label="Campanhas em destaque">
+        <div class="header-shell ad-carousel" data-ad-carousel>
+          <div class="ad-slides">
+            <article class="ad-slide is-active" data-ad-slide>
+              <img src="./assets/ad-stylewriter.jpg" alt="Campanha Stylewriter Colorline Love" />
+            </article>
+            <article class="ad-slide" data-ad-slide>
+              <img src="./assets/ad-watercooler.jpg" alt="Campanha Slayer RX360 ARGB liquid cooler" />
+            </article>
+          </div>
+          <button class="ad-arrow ad-arrow-prev" type="button" aria-label="Campanha anterior" data-ad-prev></button>
+          <button class="ad-arrow ad-arrow-next" type="button" aria-label="Campanha seguinte" data-ad-next></button>
+          <div class="ad-dots" aria-label="Selecionar campanha">
+            <button class="is-active" type="button" aria-label="Ir para campanha 1" aria-current="true" data-ad-dot></button>
+            <button type="button" aria-label="Ir para campanha 2" data-ad-dot></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="pc-finder" id="eurosys" aria-labelledby="pc-finder-title">
+        <div class="header-shell pc-finder-heading">
+          <div>
+            <p class="section-kicker">Encontra o teu PC</p>
+            <h2 id="pc-finder-title">Escolhe pelo teu orçamento</h2>
+          </div>
+          <a class="section-action" href="https://eurosys.lab.carreira.cloud/builder">Abrir configurador Eurosys</a>
+        </div>
+
+        <div class="header-shell budget-grid">
+          <article class="budget-card budget-accessible">
+            <span>Acessível</span>
+            <h3>Gaming até €800</h3>
+            <p>Entrada perfeita para jogar com fluidez e qualidade.</p>
+            <a href="https://eurosys.lab.carreira.cloud/catalogo?categoria=computer-gaming&amp;preco_max=800">Ver configurações</a>
+          </article>
+          <article class="budget-card budget-popular">
+            <span>Mais popular</span>
+            <h3>Gaming até €1.500</h3>
+            <p>Desempenho sólido para títulos exigentes em alta resolução.</p>
+            <a href="https://eurosys.lab.carreira.cloud/catalogo?categoria=computer-gaming&amp;preco_max=1500">Ver configurações</a>
+          </article>
+          <article class="budget-card budget-premium">
+            <span>Premium</span>
+            <h3>Workstations</h3>
+            <p>Potência para criação de conteúdo, vídeo e design 3D.</p>
+            <a href="https://eurosys.lab.carreira.cloud/catalogo?categoria=desktop&amp;q=workstation">Ver configurações</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="featured-stores" id="partners" aria-labelledby="stores-title">
+        <div class="header-shell stores-heading">
+          <div>
+            <p class="section-kicker">Parceiros e marcas</p>
+            <h2 id="stores-title">Featured Stores</h2>
+          </div>
+          <a class="section-action" href="#marcas">Ver todas as marcas</a>
+        </div>
+
+        <div class="header-shell brand-wall" aria-label="Produtos das marcas">
+          <a class="brand-logo-card" href="#adata"><img src="./assets/brand-logos/adata.jpg" alt="ADATA" /></a>
+          <a class="brand-logo-card" href="#aerocool"><img src="./assets/brand-logos/aerocool.jpg" alt="AeroCool" /></a>
+          <a class="brand-logo-card" href="#amd"><img src="./assets/brand-logos/amd.jpg" alt="AMD" /></a>
+          <a class="brand-logo-card" href="#aoc"><img src="./assets/brand-logos/aoc.jpg" alt="AOC" /></a>
+          <a class="brand-logo-card" href="#asrock"><img src="./assets/brand-logos/asrock.jpg" alt="ASRock" /></a>
+          <a class="brand-logo-card" href="#asus"><img src="./assets/brand-logos/asus.jpg" alt="ASUS" /></a>
+          <a class="brand-logo-card" href="#asustor"><img src="./assets/brand-logos/asustor.jpg" alt="ASUSTOR" /></a>
+          <a class="brand-logo-card" href="#blueray"><img src="./assets/brand-logos/blueray.jpg" alt="BlueRay" /></a>
+          <a class="brand-logo-card" href="#chieftec"><img src="./assets/brand-logos/chieftec.jpg" alt="Chieftec" /></a>
+          <a class="brand-logo-card" href="#crucial"><img src="./assets/brand-logos/crucial.jpg" alt="Crucial" /></a>
+          <a class="brand-logo-card" href="#ecs"><img src="./assets/brand-logos/ecs.jpg" alt="ECS Elitegroup" /></a>
+          <a class="brand-logo-card" href="#fsp"><img src="./assets/brand-logos/fsp.jpg" alt="FSP Group" /></a>
+          <a class="brand-logo-card" href="#gskill"><img src="./assets/brand-logos/gskill.jpg" alt="G.SKILL" /></a>
+          <a class="brand-logo-card" href="#gigabyte"><img src="./assets/brand-logos/gigabyte.jpg" alt="GIGABYTE" /></a>
+          <a class="brand-logo-card" href="#hannspree"><img src="./assets/brand-logos/hannspree.jpg" alt="HANNspree" /></a>
+          <a class="brand-logo-card" href="#hp"><img src="./assets/brand-logos/hp.jpg" alt="HP" /></a>
+          <a class="brand-logo-card" href="#inno3d"><img src="./assets/brand-logos/inno3d.jpg" alt="INNO3D" /></a>
+          <a class="brand-logo-card" href="#intel"><img src="./assets/brand-logos/intel.jpg" alt="Intel" /></a>
+          <a class="brand-logo-card" href="#kfa2"><img src="./assets/brand-logos/kfa2.jpg" alt="KFA2" /></a>
+          <a class="brand-logo-card" href="#kingston"><img src="./assets/brand-logos/kingston.jpg" alt="Kingston Technology" /></a>
+          <a class="brand-logo-card" href="#lexar"><img src="./assets/brand-logos/lexar.jpg" alt="Lexar" /></a>
+          <a class="brand-logo-card" href="#marsgaming"><img src="./assets/brand-logos/marsgaming.jpg" alt="Mars Gaming" /></a>
+          <a class="brand-logo-card" href="#microsoft"><img src="./assets/brand-logos/microsoft.jpg" alt="Microsoft" /></a>
+          <a class="brand-logo-card" href="#minix"><img src="./assets/brand-logos/minix.jpg" alt="MINIX" /></a>
+          <a class="brand-logo-card" href="#mkplus"><img src="./assets/brand-logos/mkplus.jpg" alt="MKPlus" /></a>
+          <a class="brand-logo-card" href="#msi"><img src="./assets/brand-logos/msi.png" alt="MSI" /></a>
+          <a class="brand-logo-card" href="#ntech"><img src="./assets/brand-logos/ntech.jpg" alt="NTech" /></a>
+          <a class="brand-logo-card" href="#nzxt"><img src="./assets/brand-logos/nzxt.jpg" alt="NZXT" /></a>
+          <a class="brand-logo-card" href="#pny"><img src="./assets/brand-logos/pny.jpg" alt="PNY" /></a>
+          <a class="brand-logo-card" href="#shuttle"><img src="./assets/brand-logos/shuttle.jpg" alt="Shuttle" /></a>
+          <a class="brand-logo-card" href="#toshiba"><img src="./assets/brand-logos/toshiba.jpg" alt="Toshiba" /></a>
+          <a class="brand-logo-card" href="#tplink"><img src="./assets/brand-logos/tplink.jpg" alt="TP-Link" /></a>
+        </div>
+      </section>
+
+      <section class="newsletter-section" aria-labelledby="newsletter-title">
+        <div class="header-shell newsletter-panel">
+          <div>
+            <p class="section-kicker">Newsletter</p>
+            <h2 id="newsletter-title">Quer ser o primeiro a receber as nossas novidades?</h2>
+            <p>Subscreva já a nossa newsletter!</p>
+          </div>
+          <form class="newsletter-form" action="#newsletter" aria-label="Subscrever newsletter">
+            <label class="sr-only" for="newsletter-email">Email</label>
+            <input id="newsletter-email" type="email" placeholder="O seu email profissional" required />
+            <button type="submit">Subscrever</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacto">
+      <div class="header-shell footer-grid">
+        <div class="footer-brand">
+          <img src="./assets/niposom-logo.png" alt="Niposom" />
+          <p>Distribuição tecnológica portuguesa para parceiros, revendedores, integradores e empresas desde 1976.</p>
+        </div>
+        <div>
+          <h2>Catálogo</h2>
+          <a href="#catalogo">Novidades</a>
+          <a href="#marcas">Marcas</a>
+          <a href="#partners">Featured Stores</a>
+          <a href="#eurosys">Eurosys</a>
+        </div>
+        <div>
+          <h2>Parceiros</h2>
+          <a href="#cliente">Área de Cliente</a>
+          <a href="#parceiro">Tornar-se Parceiro</a>
+          <a href="#suporte-rma">Suporte/RMA</a>
+          <a href="#catalogos">Catálogos</a>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p>Horário: 2ª a 6ª Feira<br />9H00-13H00, 14H00-19H00</p>
+          <a href="mailto:comercial@niposom.com">comercial@niposom.com</a>
+          <a href="tel:+351218440200">+351 218 440 200</a>
+        </div>
+      </div>
+      <div class="header-shell footer-bottom">
+        <span>© 2026 Niposom. Protótipo funcional para aprovação.</span>
+        <span>Lisboa · Aveiro · Guarda · Castelo Branco</span>
+      </div>
+    </footer>
+
+    <script src="./header.js"></script>
+  </body>
+</html>
